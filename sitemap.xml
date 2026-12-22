@@ -6,17 +6,17 @@
     xmlns:video="http://www.google.com/schemas/sitemap-video/1.1">
     <url>
         <loc>https://lfoscari.github.io/gg/hamming/</loc>
-        <lastmod>2026-12-22T10:11:59.411Z</lastmod>
+        <lastmod>2026-12-22T10:12:59.599Z</lastmod>
         <changefreq>monthly</changefreq>
     </url>
     <url>
         <loc>https://lfoscari.github.io/gg/</loc>
-        <lastmod>2026-12-22T10:11:59.411Z</lastmod>
+        <lastmod>2026-12-22T10:12:59.599Z</lastmod>
         <changefreq>monthly</changefreq>
     </url>
     <url>
         <loc>https://lfoscari.github.io/gg/turtle/</loc>
-        <lastmod>2026-12-22T10:11:59.411Z</lastmod>
+        <lastmod>2026-12-22T10:12:59.600Z</lastmod>
         <changefreq>monthly</changefreq>
     </url>
 </urlset>
